@@ -119,6 +119,7 @@ function y() {
 }
 
 alias n="nvim"
+alias z="m"
 alias lg="lazygit"
 source /opt/homebrew/share/powerlevel10k/powerlevel10k.zsh-theme
 
